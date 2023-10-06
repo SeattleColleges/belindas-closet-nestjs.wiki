@@ -14,7 +14,7 @@ Your application should now be running at `http://localhost:3000`.
 
 ## API Endpoints
 
-### Activity Controller (/products)
+### Product Controller (/products)
 - **Get All Products**: GET api/products
 - **Find Product by ID**: GET api/products/find/:id
 - **Add New Product **: POST api/products/new
