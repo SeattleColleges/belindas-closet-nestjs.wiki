@@ -21,7 +21,7 @@ Your application should now be running at `http://localhost:3000`.
 - **Update Product by ID**: PUT api/products/update/:id
 - **Delete Product by ID**: DELETE /products/remove/:id
 
-### User Controller (/user) [Commented Out]
+### User Controller (/user)
 - **Add User**: POST api/user/add
 - **Get All Users**: GET api/user
 - **Get User by ID**: GET api/user/:id
