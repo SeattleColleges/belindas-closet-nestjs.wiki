@@ -8,13 +8,13 @@ This section describes the database schema used in the application. The applicat
 
 ### Activity Collection (`events`)
 
-| Field             | Type        | Description                              |
-|-------------------|-------------|------------------------------------------|
-| `_id`             | ObjectId    | Unique identifier for the product        |
-| `createdByUser`   | ObjectId    | ID of the user who created the product   |
-| `productTitle`    | String      | Title of the product                     |
-| `eventDescription`| String      | Description of the product               |
-| `productSize`     | String      | Product size (S, M, L, XL, XXL etc.)     |
+| Field                | Type        | Description                              |
+|----------------------|-------------|------------------------------------------|
+| `_id`                | ObjectId    | Unique identifier for the product        |
+| `createdByUser`      | ObjectId    | ID of the user who created the product   |
+| `productTitle`       | String      | Title of the product                     |
+| `producttDescription`| String      | Description of the product               |
+| `productSize`        | String      | Product size (S, M, L, XL, XXL etc.)     |
 
 > See src/product/schemas/product.schema.ts for the complete object
 
