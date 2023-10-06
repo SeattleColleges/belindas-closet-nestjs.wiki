@@ -2,7 +2,7 @@
 
 This section provides a comprehensive list of the API endpoints available in the application, along with their descriptions.
 
-## Activity Controller (`/events`)
+## Product Controller (`/events`)
 
 > **Note**: These endpoints need created using Controller & Service.
 
