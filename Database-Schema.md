@@ -6,7 +6,7 @@ This section describes the database schema used in the application. The applicat
 
 ## Collections
 
-### Activity Collection (`events`)
+### Product Collection (`products`)
 
 | Field                | Type        | Description                              |
 |----------------------|-------------|------------------------------------------|
