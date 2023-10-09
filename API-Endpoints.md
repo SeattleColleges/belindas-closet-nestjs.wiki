@@ -2,13 +2,13 @@
 
 This section provides a comprehensive list of the API endpoints available in the application, along with their descriptions.
 
-## Product Controller (`/events`)
+## Product Controller (`/products`)
 
 > **Note**: These endpoints need created using Controller & Service.
 
 - `GET /products`: Fetch all products.
-- `GET /products/find/:id`: Fetch a specific product by its ID.
-- `POST /products/new`: Create a new product.
+- `GET /products/:id`: Fetch a specific product by its ID.
+- `POST /products/add`: Create a new product.
 - `PUT /products/update/:id`: Update an existing product by its ID.
 - `DELETE /products/remove/:id`: Delete a product by its ID.
 
@@ -16,7 +16,7 @@ This section provides a comprehensive list of the API endpoints available in the
 
 > **Note**: These endpoints need created using Controller & Service.
 
-- `POST /user/new`: Add a new user.
+- `POST /user/add`: Add a new user.
 - `GET /user`: Fetch all users.
 - `GET /user/:id`: Fetch a specific user by their ID.
 - `GET /user/email/:email`: Fetch a user by their email.
