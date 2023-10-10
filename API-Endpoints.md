@@ -21,6 +21,7 @@ This section provides a comprehensive list of the API endpoints available in the
 - `GET /user/find/:id`: Fetch a specific user by their ID.
 - `GET /user/email/:email`: Fetch a user by their email.
 - `PUT /user/update/:id`: Update an existing user by their ID.
+- `DELETE /user/remove/:id1: Remove an existing user by their ID.
 
 ## Auth Controller (`/auth`)
 
