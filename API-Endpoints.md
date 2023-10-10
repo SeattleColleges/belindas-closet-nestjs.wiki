@@ -16,7 +16,7 @@ This section provides a comprehensive list of the API endpoints available in the
 
 > **Note**: These endpoints need created using Controller & Service.
 
-- `POST /user/add`: Add a new user.
+- `POST /user/new`: Add a new user.
 - `GET /user`: Fetch all users.
 - `GET /user/find/:id`: Fetch a specific user by their ID.
 - `GET /user/email/:email`: Fetch a user by their email.
