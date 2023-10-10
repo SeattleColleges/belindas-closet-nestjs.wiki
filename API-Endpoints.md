@@ -8,7 +8,7 @@ This section provides a comprehensive list of the API endpoints available in the
 
 - `GET /products`: Fetch all products.
 - `GET /products/:id`: Fetch a specific product by its ID.
-- `POST /products/add`: Create a new product.
+- `POST /products/new`: Create a new product.
 - `PUT /products/update/:id`: Update an existing product by its ID.
 - `DELETE /products/remove/:id`: Delete a product by its ID.
 
