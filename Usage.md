@@ -17,20 +17,22 @@ Your application should now be running at `http://localhost:3000`.
 ### Product Controller (/products)
 - **Get All Products**: GET api/products
 - **Find Product by ID**: GET api/products/find/:id
-- **Add New Product **: POST api/products/new
+- **Add New Product**: POST api/products/new
 - **Update Product by ID**: PUT api/products/update/:id
 - **Delete Product by ID**: DELETE /products/remove/:id
+- **Archive Product by ID**: PUT /products/archive/:id
 
 ### User Controller (/user)
-- **Add User**: POST api/user/add
 - **Get All Users**: GET api/user
 - **Get User by ID**: GET api/user/:id
 - **Get User by Email**: GET api/user/email/:email
-- **Update User**: PUT api/user/update/:id
+- **Update User**: PATCH api/user/update/:id
 
 ## Auth Controller (/auth)
 - **Login**: POST api/auth/login
 - **Sign-up**: POST api/auth/signup
+- **Generate Key**: POST api/auth/key
+- **Forgot Password**: POST api/auth/forgot-password
 - **Refresh Token**: POST api/auth/refresh-token (TBD)
 - **Logout**: POST api/auth/logout (TBD)
 
